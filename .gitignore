@@ -1,0 +1,4 @@
+# Données brutes — fichiers volumineux, exclus du versioning
+*.csv
+*.xlsx
+venv/
